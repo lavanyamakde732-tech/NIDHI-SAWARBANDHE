@@ -1,0 +1,8 @@
+function changeImage() {
+    let img = document.getElementById("collegeImg");
+    let url = prompt("Enter college image URL:");
+    if (url) {
+        img.src = url;
+        alert("Image updated successfully!");
+    }
+}
